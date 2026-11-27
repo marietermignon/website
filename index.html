@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marie Termignon</title>
+  <meta name="description" content="Marie Termignon – filmographie cinéma et audiovisuel.">
+  <style>
+    @font-face { font-family:"DM Sans"; src:url("fonts/DMSans.ttf") format("truetype"); font-weight:100 1000; font-display:swap; }
+    @font-face { font-family:"DM Sans"; src:url("fonts/DMSans-Italic.ttf") format("truetype"); font-style:italic; font-weight:100 1000; font-display:swap; }
+    :root { --fond:#fff; --texte:#111; --gris:#6b6b6b; --filet:#e8e8e8; --accent:#111;
+      --police:"DM Sans", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .visuel img { transition:none !important; } }
+    body { background:var(--fond); color:var(--texte); font:300 15px/1.6 var(--police); }
+    .page { max-width:1120px; margin:0 auto; padding:0 32px 48px; }
+    a { color:inherit; text-underline-offset:5px; }
+    header { padding:96px 0 56px; }
+    h1 { font:200 clamp(2.5rem,8vw,5rem)/1.1 var(--police); letter-spacing:-.005em; }
+    .metier { margin-top:20px; color:var(--accent); font-size:.8rem; letter-spacing:.2em; text-transform:uppercase; }
+    .intro { max-width:48ch; margin-top:32px; font:300 1.25rem/1.6 var(--police); }
+    nav { position:sticky; top:0; z-index:1; display:flex; flex-wrap:wrap; gap:32px; padding:18px 0; background:var(--fond); border-block:1px solid var(--filet); }
+    nav a { text-decoration:none; font-size:.8rem; letter-spacing:.16em; text-transform:uppercase; }
+    nav a:hover, nav a:focus-visible { color:var(--accent); text-decoration:underline; }
+    section { padding-top:80px; scroll-margin-top:56px; }
+    h2 { font:300 2rem/1.2 var(--police); margin-bottom:36px; }
+    ol, ul { list-style:none; }
+    .grille { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:56px 32px; }
+    .film { display:flex; flex-direction:column; min-width:0; }
+    .visuel { position:relative; aspect-ratio:2/3; background:#f2f2f2; overflow:hidden; }
+    .visuel::before { content:attr(data-fichier); position:absolute; inset:0; display:grid; place-items:center; padding:12px; text-align:center; font-size:.75rem; color:var(--gris); overflow-wrap:anywhere; }
+    .visuel img { position:relative; display:block; width:100%; height:100%; object-fit:cover; color:transparent; transition:transform .5s ease; }
+    .film:hover img { transform:scale(1.03); }
+    .annee { order:0; margin-top:16px; color:var(--gris); font-size:.75rem; letter-spacing:.14em; font-variant-numeric:tabular-nums; }
+    .visuel { order:-1; }
+    .infos { order:1; overflow-wrap:break-word; }
+    h3 { margin:4px 0 6px; font:500 1.1rem/1.35 var(--police); letter-spacing:-.01em; }
+    h3 cite { font-style:normal; }
+    .prod { color:var(--gris); }
+    .festivals { margin-top:12px; padding-top:12px; border-top:1px solid var(--filet); font-size:.8rem; line-height:1.45; }
+    .festivals li + li { margin-top:4px; }
+    .courriel { font:300 1.5rem var(--police); }
+    footer { margin-top:96px; padding-top:24px; border-top:1px solid var(--filet); color:var(--gris); font-size:.8rem; }
+    @media (max-width:560px) {
+      .page { padding:0 20px 40px; }
+      header { padding:56px 0 40px; }
+      nav { gap:20px; }
+      section { padding-top:56px; }
+      .grille { grid-template-columns:repeat(2,minmax(0,1fr)); gap:36px 16px; }
+      h3 { font-size:1rem; }
+      .film p { font-size:.85rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>Marie Termignon</h1>
+      <!-- À COMPLÉTER : métier -->
+      <p class="metier">[Votre métier]</p>
+      <!-- À COMPLÉTER : présentation -->
+      <p class="intro">[Présentation en deux ou trois phrases : votre activité, vos domaines, les projets sur lesquels vous intervenez.]</p>
+    </header>
+      <nav aria-label="Rubriques">
+        <a href="#cinema">Cinéma</a>
+        <a href="#audiovisuel">Audiovisuel</a>
+        <a href="#contact">Contact</a>
+      </nav>
+  <main>
+    <section id="cinema" aria-labelledby="titre-cinema">
+      <h2 id="titre-cinema">Cinéma</h2>
+      <ol class="grille">
+      <li class="film">
+        <span class="annee">2026</span>
+        <div class="visuel" data-fichier="notre-salut.jpg"><img src="images/notre-salut.jpg" alt="Visuel de « Notre salut »" loading="lazy" onerror="this.remove()"></div>
+        <div class="infos">
+          <h3><cite>Notre salut</cite></h3>
+          <p>Emmanuel Marre · 155′</p>
+          <p class="prod">Kidam</p>
+          <ul class="festivals">
+            <li>Festival de Cannes 2026 – sélection officielle – Prix du scénario</li>
+          </ul>
+        </div>
+      </li>
+      <li class="film">
+        <span class="annee">2025</span>
+        <div class="visuel" data-fichier="notre-histoire-chroniques-du-caire.jpg"><img src="images/notre-histoire-chroniques-du-caire.jpg" alt="Visuel de « Notre histoire – Chroniques du Caire »" loading="lazy" onerror="this.remove()"></div>
+        <div class="infos">
+          <h3><cite>Notre histoire – Chroniques du Caire</cite></h3>
+          <p>Abu Bakr Shawky · 120′</p>
+          <p class="prod">Cinenovo</p>
+          <ul class="festivals">
+            <li>Journées cinématographiques de Carthage – Tanit d’Or</li>
+            <li>Red Sea Film Festival 2025</li>
+            <li>Tallinn Black Nights Film Festival (PÖFF) 2025</li>
+          </ul>
+        </div>
+      </li>
+      <li class="film">
+        <span class="annee">2025</span>
+        <div class="visuel" data-fichier="l-etranger.jpg"><img src="images/l-etranger.jpg" alt="Visuel de « L’étranger »" loading="lazy" onerror="this.remove()"></div>
+        <div class="infos">
+          <h3><cite>L’étranger</cite></h3>
+          <p>François Ozon · 120′</p>
+          <p class="prod">FOZ</p>
+          <ul class="festivals">
+            <li>Mostra de Venise 2025 – sélection officielle</li>
+          </ul>
+        </div>
+      </li>
+      <li class="film">
+        <span class="annee">2024</span>
+        <div class="visuel" data-fichier="c-est-pas-moi.jpg"><img src="images/c-est-pas-moi.jpg" alt="Visuel de « C’est pas moi »" loading="lazy" onerror="this.remove()"></div>
+        <div class="infos">
+          <h3><cite>C’est pas moi</cite></h3>
+          <p>Leos Carax · 41′</p>
+          <p class="prod">CG Cinéma</p>
+          <ul class="festivals">
+            <li>Festival de Cannes 2024 – sélection Cannes Première</li>
+          </ul>
+        </div>
+      </li>
+      <li class="film">
+        <span class="annee">2024</span>
+        <div class="visuel" data-fichier="spectateurs.jpg"><img src="images/spectateurs.jpg" alt="Visuel de « Spectateurs ! »" loading="lazy" onerror="this.remove()"></div>
+        <div class="infos">
+          <h3><cite>Spectateurs !</cite></h3>
+          <p>Arnaud Desplechin · 88′</p>
+          <p class="prod">CG Cinéma</p>
+          <ul class="festivals">
+            <li>Festival de Cannes 2024 – sélection Séances spéciales</li>
+          </ul>
+        </div>
+      </li>
+      <li class="film">
+        <span class="annee">2024</span>
+        <div class="visuel" data-fichier="la-prisonniere-de-bordeaux.jpg"><img src="images/la-prisonniere-de-bordeaux.jpg" alt="Visuel de « La prisonnière de Bordeaux »" loading="lazy" onerror="this.remove()"></div>
+        <div class="infos">
+          <h3><cite>La prisonnière de Bordeaux</cite></h3>
+          <p>Patricia Mazuy · 108′</p>
+          <p class="prod">Rectangle Productions</p>
+          <ul class="festivals">
+            <li>Quinzaine des cinéastes (Cannes 2024) – Sélection officielle</li>
+          </ul>
+        </div>
+      </li>
+      <li class="film">
+        <span class="annee">2024</span>
+        <div class="visuel" data-fichier="les-fantomes.jpg"><img src="images/les-fantomes.jpg" alt="Visuel de « Les fantômes »" loading="lazy" onerror="this.remove()"></div>
+        <div class="infos">
+          <h3><cite>Les fantômes</cite></h3>
+          <p>Jonathan Millet · 106′</p>
+          <p class="prod">Films Grand Huit</p>
+          <ul class="festivals">
+            <li>Semaine de la Critique (Cannes 2024) – Film d’ouverture</li>
+          </ul>
+        </div>
+      </li>
+      <li class="film">
+        <span class="annee">2024</span>
+        <div class="visuel" data-fichier="roqya.jpg"><img src="images/roqya.jpg" alt="Visuel de « Roqya »" loading="lazy" onerror="this.remove()"></div>
+        <div class="infos">
+          <h3><cite>Roqya</cite></h3>
+          <p>Saïd Belktibia · 95′</p>
+          <p class="prod">Iconoclast</p>
+          <ul class="festivals">
+            <li>Festival du Film Fantastique de Gérardmer 2023</li>
+            <li>Motel X Lisbon International Horror Film – Mention spéciale</li>
+            <li>SXSW 2023</li>
+          </ul>
+        </div>
+      </li>
+      <li class="film">
+        <span class="annee">2021</span>
+        <div class="visuel" data-fichier="la-disparition.jpg"><img src="images/la-disparition.jpg" alt="Visuel de « La Disparition »" loading="lazy" onerror="this.remove()"></div>
+        <div class="infos">
+          <h3><cite>La Disparition</cite></h3>
+          <p>Jean-Pierre Pozzi et Mathieu Sapin · 90′</p>
+          <p class="prod">Nolita Cinéma / XY Zèbre</p>
+          <ul class="festivals">
+            <li>Festival du Film Francophone d’Angoulême 2021</li>
+          </ul>
+        </div>
+      </li>
+      <li class="film">
+        <span class="annee">2016</span>
+        <div class="visuel" data-fichier="ismyrne.jpg"><img src="images/ismyrne.jpg" alt="Visuel de « Ismyrne »" loading="lazy" onerror="this.remove()"></div>
+        <div class="infos">
+          <h3><cite>Ismyrne</cite></h3>
+          <p>Joana Hadjithomas et Khalil Joreige · 50′</p>
+          <p class="prod">Abbout Productions</p>
+          <ul class="festivals">
+            <li>FID Marseille 2016</li>
+          </ul>
+        </div>
+      </li>
+      </ol>
+    </section>
+    <section id="audiovisuel" aria-labelledby="titre-audiovisuel">
+      <h2 id="titre-audiovisuel">Audiovisuel</h2>
+      <ol class="grille">
+      <li class="film">
+        <span class="annee">2026</span>
+        <div class="visuel" data-fichier="le-miracle-de-venise.jpg"><img src="images/le-miracle-de-venise.jpg" alt="Visuel de « Le miracle de Venise »" loading="lazy" onerror="this.remove()"></div>
+        <div class="infos">
+          <h3><cite>Le miracle de Venise</cite></h3>
+          <p>Laurent Portes et Paolo Santoni · 90′</p>
+          <p class="prod">Les Films d’Ici · Arte</p>
+        </div>
+      </li>
+      <li class="film">
+        <span class="annee">2025</span>
+        <div class="visuel" data-fichier="d-istanbul-au-caire-mille-manieres-d-etre-moderne.jpg"><img src="images/d-istanbul-au-caire-mille-manieres-d-etre-moderne.jpg" alt="Visuel de « D’Istanbul au Caire, mille manières d’être moderne »" loading="lazy" onerror="this.remove()"></div>
+        <div class="infos">
+          <h3><cite>D’Istanbul au Caire, mille manières d’être moderne</cite></h3>
+          <p>Ilana Navaro · 3 × 20′</p>
+          <p class="prod">Kepler 22 · Arte</p>
+        </div>
+      </li>
+      <li class="film">
+        <span class="annee">2025</span>
+        <div class="visuel" data-fichier="la-fabuleuse-histoire-de-l-argent.jpg"><img src="images/la-fabuleuse-histoire-de-l-argent.jpg" alt="Visuel de « La fabuleuse histoire de l’argent »" loading="lazy" onerror="this.remove()"></div>
+        <div class="infos">
+          <h3><cite>La fabuleuse histoire de l’argent</cite></h3>
+          <p>Épisode 4 : « Et l’argent devint virtuel »</p>
+          <p>Frédéric Wilner · 60′</p>
+          <p class="prod">Iliade Productions · Arte</p>
+        </div>
+      </li>
+      <li class="film">
+        <span class="annee">2025</span>
+        <div class="visuel" data-fichier="suzanne-valadon-sans-concession.jpg"><img src="images/suzanne-valadon-sans-concession.jpg" alt="Visuel de « Suzanne Valadon, sans concession »" loading="lazy" onerror="this.remove()"></div>
+        <div class="infos">
+          <h3><cite>Suzanne Valadon, sans concession</cite></h3>
+          <p>Flore Mongin · 52′</p>
+          <p class="prod">Bonne Compagnie · Arte</p>
+        </div>
+      </li>
+      <li class="film">
+        <span class="annee">2025</span>
+        <div class="visuel" data-fichier="tout-sur-marie.jpg"><img src="images/tout-sur-marie.jpg" alt="Visuel de « Tout sur Marie »" loading="lazy" onerror="this.remove()"></div>
+        <div class="infos">
+          <h3><cite>Tout sur Marie</cite></h3>
+          <p>Isabelle Brocard · 2 × 52′</p>
+          <p class="prod">Arturo Mio / XY Zèbre</p>
+        </div>
+      </li>
+      <li class="film">
+        <span class="annee">2024</span>
+        <div class="visuel" data-fichier="byblos-revele.jpg"><img src="images/byblos-revele.jpg" alt="Visuel de « Byblos révélé »" loading="lazy" onerror="this.remove()"></div>
+        <div class="infos">
+          <h3><cite>Byblos révélé</cite></h3>
+          <p>Philippe Aractingi · 90′</p>
+          <p class="prod">Gédéon · Arte</p>
+        </div>
+      </li>
+      <li class="film">
+        <span class="annee">2023</span>
+        <div class="visuel" data-fichier="ataturk-la-laicite-alla-turca.jpg"><img src="images/ataturk-la-laicite-alla-turca.jpg" alt="Visuel de « Atatürk, la Laïcité alla Turca »" loading="lazy" onerror="this.remove()"></div>
+        <div class="infos">
+          <h3><cite>Atatürk, la Laïcité alla Turca</cite></h3>
+          <p>Mickaël Gamrasni et Chantal de Rudder · 52′</p>
+          <p class="prod">Effervescence Doc · France 5 – La case du siècle</p>
+        </div>
+      </li>
+      <li class="film">
+        <span class="annee">2023</span>
+        <div class="visuel" data-fichier="alerte-en-mediterranee-orientale.jpg"><img src="images/alerte-en-mediterranee-orientale.jpg" alt="Visuel de « Alerte en Méditerranée orientale »" loading="lazy" onerror="this.remove()"></div>
+        <div class="infos">
+          <h3><cite>Alerte en Méditerranée orientale</cite></h3>
+          <p>Sophie Nivelle-Cardinale · 52′</p>
+          <p class="prod">Les Films d’Ici · Arte</p>
+        </div>
+      </li>
+      <li class="film">
+        <span class="annee">2023</span>
+        <div class="visuel" data-fichier="cimenterie-lafarge-la-multinationale-daesh-et-les-espions.jpg"><img src="images/cimenterie-lafarge-la-multinationale-daesh-et-les-espions.jpg" alt="Visuel de « Cimenterie Lafarge : la multinationale, Daesh et les espions »" loading="lazy" onerror="this.remove()"></div>
+        <div class="infos">
+          <h3><cite>Cimenterie Lafarge : la multinationale, Daesh et les espions</cite></h3>
+          <p>Guillaume Dasquié et Nicolas Jaillard · 52′</p>
+          <p class="prod">Studiofact</p>
+        </div>
+      </li>
+      <li class="film">
+        <span class="annee">2022</span>
+        <div class="visuel" data-fichier="vos-photos-notre-histoire.jpg"><img src="images/vos-photos-notre-histoire.jpg" alt="Visuel de « Vos photos, notre histoire »" loading="lazy" onerror="this.remove()"></div>
+        <div class="infos">
+          <h3><cite>Vos photos, notre histoire</cite></h3>
+          <p>Série documentaire</p>
+          <p>22 × 13′</p>
+          <p class="prod">Bonne Compagnie · France Télévisions</p>
+        </div>
+      </li>
+      <li class="film">
+        <span class="annee">2022</span>
+        <div class="visuel" data-fichier="gymnastique.jpg"><img src="images/gymnastique.jpg" alt="Visuel de « Gymnastique »" loading="lazy" onerror="this.remove()"></div>
+        <div class="infos">
+          <h3><cite>Gymnastique</cite></h3>
+          <p>Série documentaire</p>
+          <p>42 × 5′</p>
+          <p class="prod">La Blogothèque · Arte</p>
+        </div>
+      </li>
+      <li class="film">
+        <span class="annee">2022</span>
+        <div class="visuel" data-fichier="affaires-sensibles-un-etrange-fait-divers-au-coeur-du-nucleaire.jpg"><img src="images/affaires-sensibles-un-etrange-fait-divers-au-coeur-du-nucleaire.jpg" alt="Visuel de « Affaires sensibles – Un étrange fait divers au cœur du nucléaire »" loading="lazy" onerror="this.remove()"></div>
+        <div class="infos">
+          <h3><cite>Affaires sensibles – Un étrange fait divers au cœur du nucléaire</cite></h3>
+          <p>Jean Bulot · 45′</p>
+          <p class="prod">Kino · France 2</p>
+        </div>
+      </li>
+      <li class="film">
+        <span class="annee">2020</span>
+        <div class="visuel" data-fichier="toni-morrison-et-les-fantomes-de-l-amerique.jpg"><img src="images/toni-morrison-et-les-fantomes-de-l-amerique.jpg" alt="Visuel de « Toni Morrison et les fantômes de l’Amérique »" loading="lazy" onerror="this.remove()"></div>
+        <div class="infos">
+          <h3><cite>Toni Morrison et les fantômes de l’Amérique</cite></h3>
+          <p>Claire Laborey · 52′</p>
+          <p class="prod">Roche Productions · Arte</p>
+        </div>
+      </li>
+      <li class="film">
+        <span class="annee">2017</span>
+        <div class="visuel" data-fichier="une-langue-pour-renaitre.jpg"><img src="images/une-langue-pour-renaitre.jpg" alt="Visuel de « Une langue pour renaître »" loading="lazy" onerror="this.remove()"></div>
+        <div class="infos">
+          <h3><cite>Une langue pour renaître</cite></h3>
+          <p>Ahlem Aussant-Leroy</p>
+          <p class="prod">Les Films d’Ici Méditerranée</p>
+        </div>
+      </li>
+      </ol>
+    </section>
+    <section id="contact" aria-labelledby="titre-contact">
+      <h2 id="titre-contact">Contact</h2>
+      <!-- À COMPLÉTER : remplacer par <a href="mailto:adresse">adresse</a> -->
+      <p class="courriel">[Votre adresse e-mail]</p>
+    </section>
+  </main>
+    <footer>© 2026 Marie Termignon</footer>
+  </div>
+</body>
+</html>
