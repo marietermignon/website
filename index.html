@@ -16,14 +16,15 @@
     body { background:var(--fond); color:var(--texte); font:300 15px/1.6 var(--police); }
     .page { max-width:1120px; margin:0 auto; padding:0 32px 48px; }
     a { color:inherit; text-underline-offset:5px; }
-                      header { padding:72px 0 56px; }
-    .ligne-nom { display:flex; align-items:flex-end; justify-content:space-between; gap:24px 40px; flex-wrap:wrap; }
-    .coordonnees { display:flex; flex-direction:column; align-items:flex-end; gap:4px; text-align:right; line-height:1.4; font-style:normal; font-size:.85rem; letter-spacing:.02em; }
-    .coordonnees a { text-decoration:none; }
+                          header { display:grid; grid-template-columns:1fr auto; column-gap:40px; row-gap:10px; align-items:baseline; padding:72px 0 56px; }
+    h1 { grid-area:1 / 1; font:400 1.05rem/1.4 var(--police); letter-spacing:.04em; text-transform:uppercase; }
+    .coordonnees { display:contents; font-style:normal; }
+    .coordonnees a { font-size:.85rem; letter-spacing:.02em; text-align:right; text-decoration:none; }
     .coordonnees a:hover, .coordonnees a:focus-visible { text-decoration:underline; }
-    h1 { font:400 clamp(1.75rem,4.4vw,2.9rem)/1.1 var(--police); letter-spacing:.04em; text-transform:uppercase; }
-    .metier { margin-top:16px; color:var(--accent); font-size:.8rem; letter-spacing:.2em; text-transform:uppercase; }
-    .intro { max-width:48ch; margin-top:32px; font:300 1.25rem/1.6 var(--police); }
+    .coordonnees a:first-child { grid-area:1 / 2; }
+    .coordonnees a:last-child { grid-area:2 / 2; }
+    .metier { grid-area:2 / 1; color:var(--accent); font-size:.8rem; letter-spacing:.2em; text-transform:uppercase; }
+    .intro { grid-column:1 / -1; margin-top:32px; font:300 1.25rem/1.6 var(--police); text-align:justify; hyphens:auto; }
     nav { position:sticky; top:0; z-index:1; display:flex; flex-wrap:wrap; gap:32px; padding:18px 0; background:var(--fond); border-block:1px solid var(--filet); }
     nav a { text-decoration:none; font-size:.8rem; letter-spacing:.16em; text-transform:uppercase; }
     nav a:hover, nav a:focus-visible { color:var(--accent); text-decoration:underline; }
@@ -47,8 +48,10 @@
     footer { margin-top:96px; padding-top:24px; border-top:1px solid var(--filet); color:var(--gris); font-size:.8rem; }
     @media (max-width:560px) {
       .page { padding:0 20px 40px; }
-        header { padding:48px 0 40px; }
-      .coordonnees { align-items:flex-start; text-align:left; }
+              header { grid-template-columns:1fr; padding:48px 0 40px; }
+      h1, .coordonnees a:first-child, .coordonnees a:last-child, .metier { grid-area:auto; text-align:left; }
+      h1 { order:1; } .coordonnees a:first-child { order:2; } .coordonnees a:last-child { order:3; } .metier { order:4; margin-top:8px; }
+      .intro { order:5; }
       nav { gap:20px; }
       section { padding-top:56px; }
       .grille { grid-template-columns:repeat(2,minmax(0,1fr)); gap:36px 16px; }
@@ -58,15 +61,11 @@
   </style>
 </head>
 <body>
-  <div class="page">
-    <header>
-      <div class="ligne-nom">
-        <h1>Marie Termignon</h1>
-        <address class="coordonnees">
-          <a href="mailto:marietermignon@gmail.com">marietermignon@gmail.com</a>
-          <a href="tel:+33610636033">06 10 63 60 33</a>
-        </address>
-      </div>
+      <h1>Marie Termignon</h1>
+      <address class="coordonnees">
+        <a href="mailto:marietermignon@gmail.com">marietermignon@gmail.com</a>
+        <a href="tel:+33610636033">06 10 63 60 33</a>
+      </address>
       <p class="metier">Documentaliste audiovisuel / Archive Producer</p>
       <p class="intro">Recherche d’images, identification des sources et des ayants droit, négociation des droits et conformation : je vous accompagne dans la gestion des archives de vos projets audiovisuels, du développement à la post-production. </p>
     </header>
